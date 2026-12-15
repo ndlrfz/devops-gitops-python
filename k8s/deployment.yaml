@@ -17,5 +17,6 @@ spec:
       containers:
         - name: python-hello
           image: python-hello:latest
+          imagePullPolicy: IfNotPresent
           ports:
             - containerPort: 80
