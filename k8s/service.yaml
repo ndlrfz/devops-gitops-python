@@ -1,0 +1,16 @@
+# https://kubernetes.io/docs/concepts/services-networking/service/
+apiVersion: v1
+kind: Service
+metadata:
+  name: pythonapi
+  namespace: default
+spec:
+  selector:
+    app: pythonapi
+  type: NodePort
+  ports:
+  - name: pythonapi
+    protocol: TCP
+    port: 80
+    nodePort: 30001
+---
